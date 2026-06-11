@@ -1,0 +1,146 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "zone-1",
+        "name": "Thapar University Campus",
+        "riskLevel": "safe",
+        "fillColor": "#10B981",
+        "fillOpacity": 0.25,
+        "description": "Thapar University Campus area. Highly secure collegiate zone."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [76.3583, 30.3475],
+            [76.3592, 30.3458],
+            [76.3610, 30.3448],
+            [76.3640, 30.3443],
+            [76.3668, 30.3441],
+            [76.3695, 30.3445],
+            [76.3718, 30.3452],
+            [76.3728, 30.3465],
+            [76.3730, 30.3483],
+            [76.3725, 30.3502],
+            [76.3715, 30.3520],
+            [76.3700, 30.3535],
+            [76.3680, 30.3545],
+            [76.3658, 30.3550],
+            [76.3633, 30.3548],
+            [76.3610, 30.3540],
+            [76.3592, 30.3525],
+            [76.3583, 30.3508],
+            [76.3580, 30.3492],
+            [76.3583, 30.3475]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "zone-2",
+        "name": "Baradari Gardens Haven",
+        "riskLevel": "safe",
+        "fillColor": "#10B981",
+        "fillOpacity": 0.25,
+        "description": "Public park and recreational garden area."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [76.3838, 30.3390],
+            [76.3848, 30.3370],
+            [76.3862, 30.3355],
+            [76.3882, 30.3343],
+            [76.3905, 30.3337],
+            [76.3928, 30.3336],
+            [76.3948, 30.3341],
+            [76.3962, 30.3352],
+            [76.3968, 30.3368],
+            [76.3965, 30.3385],
+            [76.3955, 30.3400],
+            [76.3938, 30.3412],
+            [76.3915, 30.3418],
+            [76.3890, 30.3418],
+            [76.3866, 30.3413],
+            [76.3848, 30.3403],
+            [76.3838, 30.3390]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "zone-3",
+        "name": "Railway Station Transit",
+        "riskLevel": "caution",
+        "fillColor": "#F59E0B",
+        "fillOpacity": 0.25,
+        "description": "High traffic railway station perimeter. Exercise caution at night."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [76.3958, 30.3395],
+            [76.3965, 30.3385],
+            [76.3978, 30.3378],
+            [76.3998, 30.3372],
+            [76.4022, 30.3368],
+            [76.4045, 30.3367],
+            [76.4065, 30.3370],
+            [76.4078, 30.3378],
+            [76.4082, 30.3390],
+            [76.4078, 30.3403],
+            [76.4065, 30.3413],
+            [76.4045, 30.3418],
+            [76.4020, 30.3420],
+            [76.3995, 30.3418],
+            [76.3975, 30.3412],
+            [76.3962, 30.3403],
+            [76.3958, 30.3395]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "zone-4",
+        "name": "Bypass Industrial Outpost",
+        "riskLevel": "restricted",
+        "fillColor": "#EF4444",
+        "fillOpacity": 0.35,
+        "description": "Heavy transport corridors and warehouse zone. Restrict visits."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [76.3428, 30.3280],
+            [76.3448, 30.3265],
+            [76.3475, 30.3255],
+            [76.3505, 30.3250],
+            [76.3535, 30.3252],
+            [76.3558, 30.3260],
+            [76.3568, 30.3272],
+            [76.3562, 30.3290],
+            [76.3545, 30.3305],
+            [76.3522, 30.3315],
+            [76.3495, 30.3320],
+            [76.3468, 30.3318],
+            [76.3445, 30.3308],
+            [76.3430, 30.3295],
+            [76.3428, 30.3280]
+          ]
+        ]
+      }
+    }
+  ]
+}

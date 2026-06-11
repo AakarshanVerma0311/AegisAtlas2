@@ -1,0 +1,55 @@
+{
+  "PING_INTERVAL_MS": 30000,
+  "NO_MOVEMENT_THRESHOLD_MINUTES": 120,
+  "NO_MOVEMENT_RADIUS_METRES": 20,
+  "ZONE_DENSITY_ALERT_PER_KM2": 50,
+  "XP_PER_PING": 10,
+  "XP_PER_CHECKIN": 20,
+  "XP_PER_MISSION": 50,
+  "BADGES": {
+    "safe_traveller": {
+      "id": "safe_traveller",
+      "title": "Safe Traveller",
+      "icon": "shield-checkmark",
+      "desc": "Successfully pinged GPS 10 times inside municipal green zones."
+    },
+    "zone_explorer": {
+      "id": "zone_explorer",
+      "title": "Zone Explorer",
+      "icon": "compass",
+      "desc": "Logged valid GPS pings inside both green and caution zones."
+    },
+    "first_checkin": {
+      "id": "first_checkin",
+      "title": "Clearance Check",
+      "icon": "map-pin",
+      "desc": "Scanned checking status at a physical landmark checkpost."
+    },
+    "mission_complete": {
+      "id": "mission_complete",
+      "title": "Shield Guardian",
+      "icon": "ribbon",
+      "desc": "Completed one or more daily civic security missions."
+    }
+  },
+  "LANDMARKS": [
+    {
+      "id": "landmark-1",
+      "name": "Thapar Campus Gate 1",
+      "zone": "green",
+      "coords": { "lat": 30.3564, "lng": 76.3647 }
+    },
+    {
+      "id": "landmark-2",
+      "name": "Baradari Gardens Gate",
+      "zone": "green",
+      "coords": { "lat": 30.3398, "lng": 76.3869 }
+    },
+    {
+      "id": "landmark-3",
+      "name": "Patiala Railway Junction",
+      "zone": "caution",
+      "coords": { "lat": 30.3421, "lng": 76.3812 }
+    }
+  ]
+}
